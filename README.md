@@ -1,6 +1,22 @@
 # ELF-Net — Artifact Evaluation
 
-This artifact reproduces the ELF-Net Overall Performance results in Table I. It includes the 89,873,730-parameter ELF-Net student, its frozen checkpoint, C++/CUDA propagation operators, and an evaluator for 4,540 prepared DSEC frames. The model takes a motion-aware event representation and sparse LiDAR disparity and predicts dense disparity.
+This artifact reproduces the ELF-Net Overall Performance results in Table I. It includes the 89,873,730-parameter ELF-Net student, its frozen checkpoint, C++/CUDA propagation operators, and an evaluator for 4,540 prepared DSEC frames.
+
+## Method overview
+
+![Two-stage training of ELF-Net with Pseudo-LiDAR pretraining and structure-guided metric depth learning](ELF-Net-method-overview.png)
+
+1. **Pseudo-LiDAR pretraining.** Depth Anything V2 generates dense pseudo-depth from synchronized RGB images. A LiDAR scan mask samples the pseudo-depth into sparse Pseudo-LiDAR. The student learns to reconstruct the dense target from these samples and synchronized events.
+2. **Structure-guided metric depth learning.** The pretrained student combines flow-augmented events with real sparse LiDAR. Local foundation-model geometry guides surface structure, and LiDAR supervision anchors metric scale.
+
+For DSEC evaluation, the frozen student predicts dense disparity from the prepared motion-aware event representation and sparse LiDAR disparity.
+
+## Results notebook and video
+
+- [Results notebook](ELF-Net-results.ipynb) shows the Full, Night and Day evaluation scores, the 12 reference checks, and six prediction examples from the recorded A6000 run.
+- [Evaluation walkthrough (MP4, 2 min 19 s)](ELF-Net-evaluation-walkthrough.mp4) introduces the fusion method and shows how to prepare the files, run the evaluation, and read the output. The inference segment replays the recorded run at increased speed.
+
+<video controls preload="metadata" width="760" src="./ELF-Net-evaluation-walkthrough.mp4" aria-label="ELF-Net evaluation walkthrough"></video>
 
 ## Expected result
 
@@ -16,7 +32,7 @@ See the [evaluation protocol](docs/EVALUATION.md) for metric definitions and dat
 
 ### Prepare the files
 
-Download `elf-net-source.zip`, `elf_net.pth`, `elf-net-dsec-eval.tar`, `prepare_artifact.py` and `release.json` into one folder. Use Python 3.12 and choose a new destination directory.
+Download [`elf-net-dsec-eval.tar` from Figshare](https://doi.org/10.6084/m9.figshare.35183224). Put it in one folder with `elf-net-source.zip`, `elf_net.pth`, `prepare_artifact.py` and `release.json`. Use Python 3.12 and choose a new destination directory.
 
 ```bash
 python3.12 prepare_artifact.py --artifacts-dir . --manifest release.json \
