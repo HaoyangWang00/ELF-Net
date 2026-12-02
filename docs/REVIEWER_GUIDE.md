@@ -10,22 +10,16 @@ RMSE). It also produces six qualitative figures from the new predictions.
 
 ## Run the workflow
 
-1. Put the source zip, checkpoint and dataset tar beside `prepare_artifact.py`
-   and `release.json`. Run `python3.12 prepare_artifact.py --artifacts-dir .
-   --manifest release.json --destination ./elf-net-review`.
-2. Enter `elf-net-review/code`. Run `bash scripts/setup.sh --python python3.12`.
-   A CUDA toolkit/compiler and NVIDIA driver must already be installed.
-3. Run `.venv/bin/python tools/run_artifact.py --device cuda:0`.
+1. Follow the [README download steps](../README.md#run-the-evaluation) to check
+   out the versioned GitHub code, extract the prepared Figshare dataset next to
+   the checkout, and put the released checkpoint in `code/checkpoints/`.
+2. From the code directory, run `bash scripts/setup.sh --python python3.12`.
+   Use an NVIDIA driver, a CUDA toolkit, and a C++17 compiler.
+3. Run `.venv/bin/python tools/run_artifact.py --device cuda:0`. For a quick
+   check on the six example frames, add `--mode smoke`.
 4. Open the printed output directory's `REPORT.md`, `comparison.json`, and
-   `examples/`. A successful full run ends in `PASS` and records 4,540 fresh
-   inference rows plus twelve passing comparisons in `workflow.json`.
-
-The provided complete folder bundle can start at step 2. A short smoke test
-uses `--mode smoke`; its six-frame scores are not the paper's complete result.
-The full workflow never uses archived scores to replace predictions and has
-no option to skip inference. The expected scores are used only for the final
-comparison. It refuses existing output directories and leaves numbered stage
-logs on failure. See `README.md` for environment alternatives and output files.
+   `examples/`. A successful full run records 4,540 fresh inference rows and
+   twelve passing comparisons.
 
 ## Metric protocol and scope
 
