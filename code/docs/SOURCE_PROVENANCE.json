@@ -1,0 +1,13 @@
+{
+  "student_architecture_source": "BP-Net historical source at recorded commit 459c22c",
+  "student_architecture_sha256": "227df3013bd96e81371255969b20113696324b7cf818ced5723f9daac9dbd268",
+  "model_utils_sha256": "2bd448ff3ab0e9608209c7aa3abe0f0e66c7add51255437514000e4339f9a296",
+  "checkpoint_source": "DSEC_flow_60/result_ema.pth",
+  "checkpoint_sha256": "719a78168ea6721357849431861f20b899a9582634439205a0f137556fad59d8",
+  "ops_compatibility_edits": [
+    "Tensor.type() -> Tensor.scalar_type() for AT_DISPATCH",
+    "Tensor.data<T>() -> Tensor.data_ptr<T>()",
+    "absolute source paths and use_ninja=False for paths containing spaces"
+  ],
+  "scope": "Frozen single-frame Overall Performance only"
+}

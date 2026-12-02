@@ -1,0 +1,9 @@
+{
+  "file": "elf_net.pth",
+  "sha256": "719a78168ea6721357849431861f20b899a9582634439205a0f137556fad59d8",
+  "source_label": "DSEC_flow_60/result_ema.pth",
+  "epoch": 9,
+  "architecture": "historical BP-Net student (89,873,730 parameters)",
+  "input": "cached motion-aware event representation + sparse LiDAR disparity",
+  "output": "disparity pixels"
+}

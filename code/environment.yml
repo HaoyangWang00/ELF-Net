@@ -1,0 +1,16 @@
+name: elf-net-ae
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+    - torch==2.3.1
+    - torchvision==0.18.1
+    - numpy==1.26.4
+    - opencv-python==4.10.0.84
+    - timm==1.0.22
+    - einops==0.8.1
+    - setuptools>=68
+# Install torch/torchvision before building ops; see README.md.
+# The NVIDIA CUDA compiler is a host prerequisite, not provided by this YAML.
