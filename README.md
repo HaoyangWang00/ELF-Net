@@ -3,15 +3,15 @@
 <p align="center"><strong>Dense disparity from events and sparse LiDAR</strong></p>
 
 <p align="center">
-  <a href="#method-overview">Method</a> ·
-  <a href="#evaluation-results">Results</a> ·
-  <a href="#evaluation-walkthrough">Video</a> ·
-  <a href="#run-the-evaluation">Run the evaluation</a>
+  <a href="#method-overview">⚙️ Method</a> ·
+  <a href="#evaluation-results">📊 Results</a> ·
+  <a href="#evaluation-walkthrough">🎬 Video</a> ·
+  <a href="#run-the-evaluation">▶️ Run the evaluation</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/HaoyangWang00/ELF-Net/releases/download/v1.0.0/elf_net.pth"><strong>Weights</strong> (344 MiB)</a> ·
-  <a href="https://doi.org/10.6084/m9.figshare.35183224.v1"><strong>DSEC data</strong> (3.20 GiB)</a>
+  <a href="https://github.com/HaoyangWang00/ELF-Net/releases/download/v1.0.0/elf_net.pth">📦 <strong>Weights</strong> (344 MiB)</a> ·
+  <a href="https://doi.org/10.6084/m9.figshare.35183224.v1">🗂️ <strong>DSEC data</strong> (3.20 GiB)</a>
 </p>
 
 > [!TIP]
