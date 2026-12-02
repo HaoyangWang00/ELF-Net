@@ -18,6 +18,8 @@
 > **[Open the results notebook](ELF-Net-results.ipynb)**
 >
 > See all **12 reference comparisons** and **six frame-by-frame examples** with the event input, sparse LiDAR, prediction, and DSEC reference.
+>
+> You can also [watch the evaluation walkthrough](#evaluation-walkthrough).
 
 ## Method overview
 
@@ -38,7 +40,7 @@ The artifact reproduces the **Overall Performance** results from Table I on **4,
 | Night | 2,361 | 19.19 | 8.15 | 0.80 | 1.77 |
 | Day | 2,179 | 13.95 | 5.04 | 0.61 | 1.39 |
 
-All **12 reference checks** passed. See the [evaluation protocol](docs/EVALUATION.md) for metric definitions and the split.
+All **12 reference checks** passed. See the [results notebook](ELF-Net-results.ipynb) for the comparisons and the [evaluation protocol](docs/EVALUATION.md) for metric definitions and the split.
 
 ### Night and day predictions
 
