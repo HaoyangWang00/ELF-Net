@@ -1,0 +1,23 @@
+{
+  "version": "overall-performance-reviewer-workflow-1",
+  "resources": [
+    {
+      "role": "source",
+      "filename": "elf-depth-source.zip",
+      "bytes": 343968,
+      "sha256": "80199e864eebc34751d73b89401489ee201ef72a5686246c3ec0f9318e64a0ee"
+    },
+    {
+      "role": "checkpoint",
+      "filename": "elf_depth.pth",
+      "bytes": 360479862,
+      "sha256": "719a78168ea6721357849431861f20b899a9582634439205a0f137556fad59d8"
+    },
+    {
+      "role": "dataset",
+      "filename": "elf-depth-dsec-eval.tar",
+      "bytes": 3457669120,
+      "sha256": "977b66c58b5183a1825bf9683d9153d7d954d57274d105a886f3dbd85f89fae5"
+    }
+  ]
+}

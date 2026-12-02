@@ -1,0 +1,1 @@
+Actual frozen-network inference examples. Colors show disparity in [0,80] pixels; invalid reference pixels are black. Display clipping does not enter metric computation. Per-image scores are in index.json.

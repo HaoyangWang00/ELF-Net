@@ -1,0 +1,44 @@
+[
+  {
+    "sequence": "zurich_city_10_a",
+    "frame": "000000",
+    "image": "zurich_city_10_a_000000.png",
+    "MAE": 0.9435615016118173,
+    "RMSE": 2.2735698124877506
+  },
+  {
+    "sequence": "zurich_city_10_b",
+    "frame": "000000",
+    "image": "zurich_city_10_b_000000.png",
+    "MAE": 0.8009558139160231,
+    "RMSE": 1.4416228299456006
+  },
+  {
+    "sequence": "zurich_city_11_a",
+    "frame": "000000",
+    "image": "zurich_city_11_a_000000.png",
+    "MAE": 0.5171993651011577,
+    "RMSE": 1.4041150542300824
+  },
+  {
+    "sequence": "zurich_city_11_a",
+    "frame": "000232",
+    "image": "zurich_city_11_a_000232.png",
+    "MAE": 0.9664357766628868,
+    "RMSE": 2.0005238557435887
+  },
+  {
+    "sequence": "zurich_city_11_b",
+    "frame": "000000",
+    "image": "zurich_city_11_b_000000.png",
+    "MAE": 0.4745419093087089,
+    "RMSE": 1.008801094306505
+  },
+  {
+    "sequence": "zurich_city_11_c",
+    "frame": "000000",
+    "image": "zurich_city_11_c_000000.png",
+    "MAE": 0.5752215110332783,
+    "RMSE": 1.2736277018814341
+  }
+]

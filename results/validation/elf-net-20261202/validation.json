@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "system": "ELF-Net",
+  "date": "2026-12-02",
+  "scope": "Frozen single-frame network inference on the supplied DSEC evaluation cache",
+  "gpu": "NVIDIA RTX A6000",
+  "pytorch": "2.3.1+cu121",
+  "cuda_compiler": "12.4",
+  "clean_checkout_prepared": true,
+  "source_recompiled": true,
+  "resources": [
+    {
+      "role": "source",
+      "filename": "elf-net-source.zip",
+      "bytes": 343968,
+      "sha256": "a9c91b40ea343baa4164bd02eacb23b95552dd6b773f283d6b5bbf8767d27c59"
+    },
+    {
+      "role": "checkpoint",
+      "filename": "elf_net.pth",
+      "bytes": 360479862,
+      "sha256": "719a78168ea6721357849431861f20b899a9582634439205a0f137556fad59d8"
+    },
+    {
+      "role": "dataset",
+      "filename": "elf-net-dsec-eval.tar",
+      "bytes": 3457669120,
+      "sha256": "acc189c19b402802e9dc55429b75cacbf0ad0749b489b01772a6177923f17591"
+    }
+  ],
+  "dataset_file_hashes_checked": 13630,
+  "strict_checkpoint_loading": true,
+  "full_inference_frames": 4540,
+  "smoke_inference_frames": 6,
+  "comparison_metrics": 12,
+  "all_match_paper_two_decimals": true,
+  "maximum_absolute_metric_difference": 0.00024938503658944455,
+  "example_figures": 6,
+  "corrupt_checkpoint_rejected": true,
+  "workflow_seconds": 472.41,
+  "table1": {
+    "Full": {
+      "frames": 4540,
+      "1PE": 16.675515384672416,
+      "2PE": 6.658626636190203,
+      "MAE": 0.7086376693925085,
+      "RMSE": 1.5860655369042465
+    },
+    "Night": {
+      "frames": 2361,
+      "1PE": 19.192167620879804,
+      "2PE": 8.151576484696076,
+      "MAE": 0.7962547543955409,
+      "RMSE": 1.7654206325858623
+    },
+    "Day": {
+      "frames": 2179,
+      "1PE": 13.948660896519302,
+      "2PE": 5.040978819612706,
+      "MAE": 0.6137024065691218,
+      "RMSE": 1.3917298871087926
+    }
+  },
+  "dependency_installation": {
+    "compatible_setup": "PASS: fresh Python 3.12 venv with the host PyTorch and CUDA dependencies, plus pinned NumPy and OpenCV installed from wheels",
+    "fully_isolated_download": "Unverified: the host proxy returned HTTP 502, and the direct CUDA wheel download was stopped before completion"
+  },
+  "website": {
+    "local_http_resources_with_status_200": 21,
+    "anchors_checked": 5,
+    "download_sizes_match_manifest": true,
+    "browser": "Chrome headless: system name, three evaluation tabs and six example choices"
+  }
+}

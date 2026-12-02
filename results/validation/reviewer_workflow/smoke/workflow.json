@@ -1,0 +1,93 @@
+{
+  "mode": "smoke",
+  "status": "PASS",
+  "started_utc": "2026-12-01T16:22:23.088536+00:00",
+  "python": "/tmp/elf-reviewer-compatible-env/bin/python",
+  "output": "/tmp/elf reviewer compatible 20261202/smoke-result",
+  "steps": [
+    {
+      "name": "00_dependencies",
+      "command": [
+        "/tmp/elf-reviewer-compatible-env/bin/python",
+        "tools/check_dependencies.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.1127071709925076
+    },
+    {
+      "name": "01_dataset",
+      "command": [
+        "/tmp/elf-reviewer-compatible-env/bin/python",
+        "/tmp/elf reviewer compatible 20261202/dataset/verify.py",
+        "--root",
+        "/tmp/elf reviewer compatible 20261202/dataset/dsec_eval",
+        "--hash"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 9.223180493005202
+    },
+    {
+      "name": "03_environment",
+      "command": [
+        "/tmp/elf-reviewer-compatible-env/bin/python",
+        "tools/check_environment.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 4.968362967003486
+    },
+    {
+      "name": "04_inference",
+      "command": [
+        "/tmp/elf-reviewer-compatible-env/bin/python",
+        "evaluate.py",
+        "--device",
+        "cuda:4",
+        "--data-root",
+        "/tmp/elf reviewer compatible 20261202/dataset/dsec_eval",
+        "--output",
+        "/tmp/elf reviewer compatible 20261202/smoke-result/inference",
+        "--batch-size",
+        "1",
+        "--workers",
+        "0",
+        "--save-examples",
+        "--split",
+        "/tmp/elf reviewer compatible 20261202/dataset/splits/demo.txt"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 15.658434545999626
+    },
+    {
+      "name": "05_report",
+      "command": [
+        "/tmp/elf-reviewer-compatible-env/bin/python",
+        "tools/report.py",
+        "--csv",
+        "/tmp/elf reviewer compatible 20261202/smoke-result/inference/per_frame.csv",
+        "--output",
+        "/tmp/elf reviewer compatible 20261202/smoke-result/table1.json"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.05489256999862846
+    },
+    {
+      "name": "06_examples",
+      "command": [
+        "/tmp/elf-reviewer-compatible-env/bin/python",
+        "tools/render_examples.py",
+        "--inference",
+        "/tmp/elf reviewer compatible 20261202/smoke-result/inference",
+        "--data-root",
+        "/tmp/elf reviewer compatible 20261202/dataset/dsec_eval",
+        "--output",
+        "/tmp/elf reviewer compatible 20261202/smoke-result/examples"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.5231776120053837
+    }
+  ],
+  "checkpoint_sha256": "719a78168ea6721357849431861f20b899a9582634439205a0f137556fad59d8",
+  "frames": 6,
+  "full_paper_result_reproduced": false,
+  "elapsed_seconds": 31.411680172997876
+}

@@ -1,0 +1,106 @@
+{
+  "scope": "Frozen single-frame ELF-Depth Overall Performance",
+  "date": "2026-12-02",
+  "frames": 4540,
+  "strict_checkpoint_load": true,
+  "checkpoint_sha256": "719a78168ea6721357849431861f20b899a9582634439205a0f137556fad59d8",
+  "full_inference_device": "cuda:4",
+  "full_inference_seconds": 377.27122246100043,
+  "image_average": {
+    "Full": {
+      "1PE": 16.67538881435499,
+      "2PE": 6.658599934928589,
+      "MAE": 0.7086361500987518,
+      "RMSE": 1.5860612070004743
+    },
+    "Night": {
+      "1PE": 19.191904707936125,
+      "2PE": 8.151527533035546,
+      "MAE": 0.7962524702079219,
+      "RMSE": 1.7654150441626069
+    },
+    "Day": {
+      "1PE": 13.948682056784975,
+      "2PE": 5.040976227204623,
+      "MAE": 0.6137017160566454,
+      "RMSE": 1.39172692084178
+    }
+  },
+  "difference_from_reference": {
+    "Full": {
+      "1PE": -3.132128358984687e-05,
+      "2PE": -2.6011159685701557e-05,
+      "MAE": 1.9585991350989929e-07,
+      "RMSE": -1.0737351425760266e-06
+    },
+    "Night": {
+      "1PE": -1.3527907089638802e-05,
+      "2PE": -6.2340763726354e-05,
+      "MAE": 4.3678403083280415e-07,
+      "RMSE": -1.4703957575967763e-06
+    },
+    "Day": {
+      "1PE": -5.060084390251518e-05,
+      "2PE": 1.3352858280413216e-05,
+      "MAE": -6.518728257187689e-08,
+      "RMSE": -6.439436268657062e-07
+    }
+  },
+  "batch1_vs_batch4_six_frame_differences": {
+    "zurich_city_10_a/000000": {
+      "1PE": -0.00421469664720675,
+      "2PE": 0.004214696647208527,
+      "MAE": 2.45873147745046e-05,
+      "RMSE": -5.361608168730214e-05,
+      "max_disparity_difference_vs_archived": 0.07077980041503906
+    },
+    "zurich_city_10_b/000000": {
+      "1PE": -0.011102475852112548,
+      "2PE": -0.00222049517042322,
+      "MAE": -6.0821974517066835e-05,
+      "RMSE": -0.00010135772089836514,
+      "max_disparity_difference_vs_archived": 0.019437789916992188
+    },
+    "zurich_city_11_a/000000": {
+      "1PE": 0.0,
+      "2PE": 0.003469772498583268,
+      "MAE": 4.576400243450074e-05,
+      "RMSE": 0.0002978979808743176,
+      "max_disparity_difference_vs_archived": 0.030200958251953125
+    },
+    "zurich_city_11_b/000000": {
+      "1PE": -0.001416932341481214,
+      "2PE": -0.00141693234148077,
+      "MAE": -3.862742452009904e-06,
+      "RMSE": 1.5672320407666973e-05,
+      "max_disparity_difference_vs_archived": 0.03403472900390625
+    },
+    "zurich_city_11_c/000000": {
+      "1PE": 0.001279803422194803,
+      "2PE": 0.0,
+      "MAE": -6.849668105823881e-06,
+      "RMSE": -2.0317304249450885e-05,
+      "max_disparity_difference_vs_archived": 0.02573394775390625
+    },
+    "zurich_city_11_a/000232": {
+      "1PE": -0.005964736477942267,
+      "2PE": 0.0023858945911765517,
+      "MAE": 4.493886170231498e-05,
+      "RMSE": 0.00013345809467280034,
+      "max_disparity_difference_vs_archived": 0.03672218322753906
+    }
+  },
+  "dataset_file_hashes_verified": 13630,
+  "website": {
+    "local_links_and_anchors_checked": 33,
+    "static_http_requests_checked": 22,
+    "status": "PASS",
+    "browser_visual_check": "not performed; no browser automation available"
+  },
+  "validation": "PASS",
+  "scope_limits": [
+    "Prepared feature caches; raw-event generation and training lineage not reproduced",
+    "No baseline training, MOS, factor graph or runtime-benchmark validation",
+    "Website static resources and HTTP verified; no automated visual browser check"
+  ]
+}

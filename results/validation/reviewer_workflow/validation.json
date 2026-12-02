@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "date": "2026-12-02",
+  "scope": "Supplied frozen checkpoint -> full Overall Performance and actual qualitative examples",
+  "preparation": "Public source/checkpoint/dataset resources verified and unpacked into a fresh independent directory",
+  "dependency_installation": "Temporary virtual environment reused existing PyTorch/support packages; NumPy 1.26.4 and OpenCV 4.10.0.84 were newly installed locally. Not a fresh installation of every dependency.",
+  "all_direct_dependency_versions_checked": true,
+  "source_recompiled": true,
+  "fresh_inference_frames": 4540,
+  "comparison_metrics": 12,
+  "all_match_paper_two_decimals": true,
+  "example_figures": 6,
+  "smoke_workflow_pass": true,
+  "corrupt_checkpoint_rejected": true,
+  "workflow_seconds": 515.7775726370019,
+  "source_archive_sha256": "80199e864eebc34751d73b89401489ee201ef72a5686246c3ec0f9318e64a0ee",
+  "results": "code/results/validation/reviewer_workflow/full",
+  "stages": [
+    {
+      "name": "00_dependencies",
+      "exit_code": 0,
+      "elapsed_seconds": 0.1043959769885987
+    },
+    {
+      "name": "01_dataset",
+      "exit_code": 0,
+      "elapsed_seconds": 8.813193705005688
+    },
+    {
+      "name": "02_build",
+      "exit_code": 0,
+      "elapsed_seconds": 68.09813703599502
+    },
+    {
+      "name": "03_environment",
+      "exit_code": 0,
+      "elapsed_seconds": 5.285151629010215
+    },
+    {
+      "name": "04_inference",
+      "exit_code": 0,
+      "elapsed_seconds": 432.0043541299965
+    },
+    {
+      "name": "05_report",
+      "exit_code": 0,
+      "elapsed_seconds": 0.07323880201147404
+    },
+    {
+      "name": "06_examples",
+      "exit_code": 0,
+      "elapsed_seconds": 0.562632079992909
+    }
+  ],
+  "full_workflow_tested_source_archive_sha256": "201e199d9bcb9e512405fab8e58201dc0d2731f9a31b0f02ec916848fe404930",
+  "post_validation_visualization_update": "Shared display range changed to 0\u201380 px; all six figures regenerated from the same saved predictions. Inference, metric and workflow sources are unchanged.",
+  "tested_inference_and_workflow_source_sha256": {
+    "evaluate.py": "6def3c0284bf07f867de1fb733bcba95eebf4c8d9d401e4ecfa846549440298a",
+    "tools/run_artifact.py": "7f1f7e3e7334af63be28ddeb88bd792761a50c4fb62e994b5f7e7c675e5a0883",
+    "tools/report.py": "084b7d1061061be88a9ce2081e1a9f1e75c4b4c5cd0ed64e129c5e2c85e7188b",
+    "tools/check_dependencies.py": "84945440c5592f606900524780c4f88e52b6d0351ae5db7312eeefe5ba7f1893",
+    "tools/check_environment.py": "fea7b39e421a1ac5ae644d532c544565732cadc1c5fd5a37535d4edd592178a7",
+    "models/BPNet.py": "227df3013bd96e81371255969b20113696324b7cf818ced5723f9daac9dbd268",
+    "models/utils.py": "2bd448ff3ab0e9608209c7aa3abe0f0e66c7add51255437514000e4339f9a296",
+    "requirements.txt": "784cc934e5e408e5f00cf1914385b835c9babab511a61ca49842bd5fbc8bae3e",
+    "scripts/setup.sh": "069fab363dd4c5b55175a8a7f663b45e3b72d67527a2aaa308130d5f181ad8b6",
+    "tools/prepare_artifact.py": "62732de91c7dd5d35a7df52b90842a4c8d7e82cf9b591874e28ff03ddf9ae927"
+  }
+}

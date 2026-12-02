@@ -1,0 +1,102 @@
+{
+  "mode": "full",
+  "status": "PASS",
+  "started_utc": "2026-12-01T16:19:02.418770+00:00",
+  "python": "/tmp/elf-reviewer-compatible-env/bin/python",
+  "output": "/tmp/elf reviewer compatible 20261202/overall-result",
+  "steps": [
+    {
+      "name": "00_dependencies",
+      "command": [
+        "/tmp/elf-reviewer-compatible-env/bin/python",
+        "tools/check_dependencies.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.1043959769885987
+    },
+    {
+      "name": "01_dataset",
+      "command": [
+        "/tmp/elf-reviewer-compatible-env/bin/python",
+        "/tmp/elf reviewer compatible 20261202/dataset/verify.py",
+        "--root",
+        "/tmp/elf reviewer compatible 20261202/dataset/dsec_eval",
+        "--hash"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 8.813193705005688
+    },
+    {
+      "name": "02_build",
+      "command": [
+        "/tmp/elf-reviewer-compatible-env/bin/python",
+        "ops/setup.py",
+        "build_ext",
+        "--inplace"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 68.09813703599502
+    },
+    {
+      "name": "03_environment",
+      "command": [
+        "/tmp/elf-reviewer-compatible-env/bin/python",
+        "tools/check_environment.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 5.285151629010215
+    },
+    {
+      "name": "04_inference",
+      "command": [
+        "/tmp/elf-reviewer-compatible-env/bin/python",
+        "evaluate.py",
+        "--device",
+        "cuda:4",
+        "--data-root",
+        "/tmp/elf reviewer compatible 20261202/dataset/dsec_eval",
+        "--output",
+        "/tmp/elf reviewer compatible 20261202/overall-result/inference",
+        "--batch-size",
+        "4",
+        "--workers",
+        "4",
+        "--save-examples"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 432.0043541299965
+    },
+    {
+      "name": "05_report",
+      "command": [
+        "/tmp/elf-reviewer-compatible-env/bin/python",
+        "tools/report.py",
+        "--csv",
+        "/tmp/elf reviewer compatible 20261202/overall-result/inference/per_frame.csv",
+        "--output",
+        "/tmp/elf reviewer compatible 20261202/overall-result/table1.json"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.07323880201147404
+    },
+    {
+      "name": "06_examples",
+      "command": [
+        "/tmp/elf-reviewer-compatible-env/bin/python",
+        "tools/render_examples.py",
+        "--inference",
+        "/tmp/elf reviewer compatible 20261202/overall-result/inference",
+        "--data-root",
+        "/tmp/elf reviewer compatible 20261202/dataset/dsec_eval",
+        "--output",
+        "/tmp/elf reviewer compatible 20261202/overall-result/examples"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.562632079992909
+    }
+  ],
+  "checkpoint_sha256": "719a78168ea6721357849431861f20b899a9582634439205a0f137556fad59d8",
+  "frames": 4540,
+  "full_paper_result_reproduced": true,
+  "elapsed_seconds": 515.7775726370019
+}

@@ -1,0 +1,93 @@
+{
+  "mode": "smoke",
+  "status": "PASS",
+  "started_utc": "2026-12-02T02:17:29.391922+00:00",
+  "python": "/tmp/elf-net-ae.Ae7NF30Y/cached-compatible-venv/bin/python",
+  "output": "/tmp/elf-net-ae.Ae7NF30Y/reviewer-smoke",
+  "steps": [
+    {
+      "name": "00_dependencies",
+      "command": [
+        "/tmp/elf-net-ae.Ae7NF30Y/cached-compatible-venv/bin/python",
+        "tools/check_dependencies.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.10830885599716567
+    },
+    {
+      "name": "01_dataset",
+      "command": [
+        "/tmp/elf-net-ae.Ae7NF30Y/cached-compatible-venv/bin/python",
+        "/tmp/elf-net-ae.Ae7NF30Y/elf-net-review/dataset/verify.py",
+        "--root",
+        "/tmp/elf-net-ae.Ae7NF30Y/elf-net-review/dataset/dsec_eval",
+        "--hash"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 9.756358287006151
+    },
+    {
+      "name": "03_environment",
+      "command": [
+        "/tmp/elf-net-ae.Ae7NF30Y/cached-compatible-venv/bin/python",
+        "tools/check_environment.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 5.600418864982203
+    },
+    {
+      "name": "04_inference",
+      "command": [
+        "/tmp/elf-net-ae.Ae7NF30Y/cached-compatible-venv/bin/python",
+        "evaluate.py",
+        "--device",
+        "cuda:0",
+        "--data-root",
+        "/tmp/elf-net-ae.Ae7NF30Y/elf-net-review/dataset/dsec_eval",
+        "--output",
+        "/tmp/elf-net-ae.Ae7NF30Y/reviewer-smoke/inference",
+        "--batch-size",
+        "4",
+        "--workers",
+        "4",
+        "--save-examples",
+        "--split",
+        "/tmp/elf-net-ae.Ae7NF30Y/elf-net-review/dataset/splits/demo.txt"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 13.09801993801375
+    },
+    {
+      "name": "05_report",
+      "command": [
+        "/tmp/elf-net-ae.Ae7NF30Y/cached-compatible-venv/bin/python",
+        "tools/report.py",
+        "--csv",
+        "/tmp/elf-net-ae.Ae7NF30Y/reviewer-smoke/inference/per_frame.csv",
+        "--output",
+        "/tmp/elf-net-ae.Ae7NF30Y/reviewer-smoke/table1.json"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.06790200900286436
+    },
+    {
+      "name": "06_examples",
+      "command": [
+        "/tmp/elf-net-ae.Ae7NF30Y/cached-compatible-venv/bin/python",
+        "tools/render_examples.py",
+        "--inference",
+        "/tmp/elf-net-ae.Ae7NF30Y/reviewer-smoke/inference",
+        "--data-root",
+        "/tmp/elf-net-ae.Ae7NF30Y/elf-net-review/dataset/dsec_eval",
+        "--output",
+        "/tmp/elf-net-ae.Ae7NF30Y/reviewer-smoke/examples"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.5881153740047012
+    }
+  ],
+  "checkpoint_sha256": "719a78168ea6721357849431861f20b899a9582634439205a0f137556fad59d8",
+  "frames": 6,
+  "full_paper_result_reproduced": false,
+  "elapsed_seconds": 30.168347350001568
+}

@@ -1,0 +1,1 @@
+Validation of the public preparation script and reviewer entry point from downloaded archives. Dependency installation is tested in a temporary virtual environment with existing PyTorch and supporting packages visible; NumPy/OpenCV are installed locally in that virtual environment. This does not claim a completely fresh network install of every PyTorch/CUDA dependency.

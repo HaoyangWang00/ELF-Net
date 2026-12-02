@@ -1,0 +1,52 @@
+/home/haoyang22/miniconda3/envs/mapanything/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+MODEL {"checkpoint": "/tmp/elf-net-ae.Ae7NF30Y/elf-net-review/code/checkpoints/elf_net.pth", "checkpoint_sha256": "719a78168ea6721357849431861f20b899a9582634439205a0f137556fad59d8", "checkpoint_epoch": 9, "checkpoint_saved_metric": 1.5855815860014113, "architecture_commit": "459c22c", "architecture": "released_single_frame", "architecture_sha256": "227df3013bd96e81371255969b20113696324b7cf818ced5723f9daac9dbd268", "model_utils_sha256": "2bd448ff3ab0e9608209c7aa3abe0f0e66c7add51255437514000e4339f9a296", "parameters": 89873730, "strict_loading": true, "input_mode": "flow", "sparse_folder": "disparity/raw", "target_format": "disparity", "split": "/tmp/elf-net-ae.Ae7NF30Y/elf-net-review/dataset/dsec_eval/splits-seq/test.txt", "split_sha256": "d765a07b08aeaca1b6030260bf13204c71030bd2d7cb8e16479598ed2c2cba0b", "split_frames": 4540, "requested_frames": 4540, "torch": "2.3.1+cu121", "device": "cuda:0", "gpu": "NVIDIA RTX A6000", "precision": "float32", "batch_size": 4, "protocol": "Per-image metrics, then arithmetic mean; GT > 0", "version": "ELF-Net Overall Performance artifact, single frame", "target_units": "disparity pixels", "grouping": {"Night": ["zurich_city_10_a", "zurich_city_10_b"], "Day": ["zurich_city_11_a", "zurich_city_11_b", "zurich_city_11_c"]}, "grouping_basis": "Checked the corresponding local RGB frames: sequence 10 is night/dusk, sequence 11 is daylight", "intrinsics": "identity, matching the existing DSEC evaluation code"}
+/home/haoyang22/miniconda3/envs/mapanything/lib/python3.12/site-packages/torch/nn/functional.py:4129: UserWarning: nn.functional.upsample_nearest is deprecated. Use nn.functional.interpolate instead.
+  warnings.warn("nn.functional.upsample_nearest is deprecated. Use nn.functional.interpolate instead.")
+PROGRESS 100/4540 8.29 fps ETA 535s
+PROGRESS 200/4540 9.96 fps ETA 436s
+PROGRESS 300/4540 10.36 fps ETA 409s
+PROGRESS 400/4540 10.78 fps ETA 384s
+PROGRESS 500/4540 11.06 fps ETA 365s
+PROGRESS 600/4540 11.26 fps ETA 350s
+PROGRESS 700/4540 11.40 fps ETA 337s
+PROGRESS 800/4540 11.52 fps ETA 325s
+PROGRESS 900/4540 11.61 fps ETA 314s
+PROGRESS 1000/4540 11.68 fps ETA 303s
+PROGRESS 1100/4540 11.75 fps ETA 293s
+PROGRESS 1200/4540 11.80 fps ETA 283s
+PROGRESS 1300/4540 11.84 fps ETA 274s
+PROGRESS 1400/4540 11.88 fps ETA 264s
+PROGRESS 1500/4540 11.91 fps ETA 255s
+PROGRESS 1600/4540 11.93 fps ETA 246s
+PROGRESS 1700/4540 11.95 fps ETA 238s
+PROGRESS 1800/4540 11.98 fps ETA 229s
+PROGRESS 1900/4540 12.00 fps ETA 220s
+PROGRESS 2000/4540 12.02 fps ETA 211s
+PROGRESS 2100/4540 12.04 fps ETA 203s
+PROGRESS 2200/4540 12.05 fps ETA 194s
+PROGRESS 2300/4540 12.06 fps ETA 186s
+PROGRESS 2400/4540 12.07 fps ETA 177s
+PROGRESS 2500/4540 12.08 fps ETA 169s
+PROGRESS 2600/4540 12.08 fps ETA 161s
+PROGRESS 2700/4540 12.09 fps ETA 152s
+PROGRESS 2800/4540 12.09 fps ETA 144s
+PROGRESS 2900/4540 12.09 fps ETA 136s
+PROGRESS 3000/4540 12.10 fps ETA 127s
+PROGRESS 3100/4540 12.10 fps ETA 119s
+PROGRESS 3200/4540 12.11 fps ETA 111s
+PROGRESS 3300/4540 12.11 fps ETA 102s
+PROGRESS 3400/4540 12.12 fps ETA 94s
+PROGRESS 3500/4540 12.12 fps ETA 86s
+PROGRESS 3600/4540 12.12 fps ETA 78s
+PROGRESS 3700/4540 12.13 fps ETA 69s
+PROGRESS 3800/4540 12.13 fps ETA 61s
+PROGRESS 3900/4540 12.13 fps ETA 53s
+PROGRESS 4000/4540 12.14 fps ETA 44s
+PROGRESS 4100/4540 12.14 fps ETA 36s
+PROGRESS 4200/4540 12.11 fps ETA 28s
+PROGRESS 4300/4540 12.12 fps ETA 20s
+PROGRESS 4400/4540 12.12 fps ETA 12s
+PROGRESS 4500/4540 12.12 fps ETA 3s
+PROGRESS 4540/4540 12.12 fps ETA 0s
+RESULT {"metadata": {"checkpoint": "/tmp/elf-net-ae.Ae7NF30Y/elf-net-review/code/checkpoints/elf_net.pth", "checkpoint_sha256": "719a78168ea6721357849431861f20b899a9582634439205a0f137556fad59d8", "checkpoint_epoch": 9, "checkpoint_saved_metric": 1.5855815860014113, "architecture_commit": "459c22c", "architecture": "released_single_frame", "architecture_sha256": "227df3013bd96e81371255969b20113696324b7cf818ced5723f9daac9dbd268", "model_utils_sha256": "2bd448ff3ab0e9608209c7aa3abe0f0e66c7add51255437514000e4339f9a296", "parameters": 89873730, "strict_loading": true, "input_mode": "flow", "sparse_folder": "disparity/raw", "target_format": "disparity", "split": "/tmp/elf-net-ae.Ae7NF30Y/elf-net-review/dataset/dsec_eval/splits-seq/test.txt", "split_sha256": "d765a07b08aeaca1b6030260bf13204c71030bd2d7cb8e16479598ed2c2cba0b", "split_frames": 4540, "requested_frames": 4540, "torch": "2.3.1+cu121", "device": "cuda:0", "gpu": "NVIDIA RTX A6000", "precision": "float32", "batch_size": 4, "protocol": "Per-image metrics, then arithmetic mean; GT > 0", "version": "ELF-Net Overall Performance artifact, single frame", "target_units": "disparity pixels", "grouping": {"Night": ["zurich_city_10_a", "zurich_city_10_b"], "Day": ["zurich_city_11_a", "zurich_city_11_b", "zurich_city_11_c"]}, "grouping_basis": "Checked the corresponding local RGB frames: sequence 10 is night/dusk, sequence 11 is daylight", "intrinsics": "identity, matching the existing DSEC evaluation code"}, "elapsed_seconds": 374.53787624201505, "completed_frames": 4540, "complete": true, "metrics": {"Full": {"frames": 4540, "valid_pixels": 261489577, "image_average": {"1PE": 16.67551538467242, "2PE": 6.658626636190204, "MAE": 0.7086376693925086, "RMSE": 1.5860655369042465}, "pixel_average": {"1PE": 15.555838388158776, "2PE": 6.019568802927851, "MAE": 0.669094438648897, "RMSE": 1.6394163721966677}}, "zurich_city_10_a": {"frames": 1158, "valid_pixels": 44570640, "image_average": {"1PE": 21.130105214945345, "2PE": 9.01318994527678, "MAE": 0.8684504742861437, "RMSE": 1.944752263416698}, "pixel_average": {"1PE": 20.856447203809502, "2PE": 8.86539659291408, "MAE": 0.85835730578257, "RMSE": 2.0487783101741552}}, "Night": {"frames": 2361, "valid_pixels": 90070211, "image_average": {"1PE": 19.192167620879804, "2PE": 8.151576484696076, "MAE": 0.7962547543955409, "RMSE": 1.7654206325858623}, "pixel_average": {"1PE": 19.06497920827564, "2PE": 8.103180750847802, "MAE": 0.7918747134596902, "RMSE": 1.9242915719857119}}, "zurich_city_10_b": {"frames": 1203, "valid_pixels": 45499571, "image_average": {"1PE": 17.326721458013722, "2PE": 7.32219295406228, "MAE": 0.7267596225307711, "RMSE": 1.5927971674968282}, "pixel_average": {"1PE": 17.310086286308064, "2PE": 7.356526504392756, "MAE": 0.7267494469227851, "RMSE": 1.793990332507211}}, "zurich_city_11_a": {"frames": 233, "valid_pixels": 19070162, "image_average": {"1PE": 14.3282915484263, "2PE": 5.041042910513923, "MAE": 0.6466553224619039, "RMSE": 1.5329641677401489}, "pixel_average": {"1PE": 14.187829133281616, "2PE": 4.961908556413941, "MAE": 0.6399966114606757, "RMSE": 1.6811685623688426}}, "Day": {"frames": 2179, "valid_pixels": 171419366, "image_average": {"1PE": 13.948660896519302, "2PE": 5.040978819612706, "MAE": 0.6137024065691218, "RMSE": 1.3917298871087926}, "pixel_average": {"1PE": 13.712003228386692, "2PE": 4.924760368090499, "MAE": 0.6045810437105087, "RMSE": 1.4677381564889158}}, "zurich_city_11_b": {"frames": 967, "valid_pixels": 77812955, "image_average": {"1PE": 14.008054322312626, "2PE": 4.958174974558992, "MAE": 0.6018162196170757, "RMSE": 1.2957252964628299}, "pixel_average": {"1PE": 13.689866937966821, "2PE": 4.803660264540783, "MAE": 0.5904797172680185, "RMSE": 1.3443986886937678}}, "zurich_city_11_c": {"frames": 979, "valid_pixels": 74536249, "image_average": {"1PE": 13.799644160424844, "2PE": 5.122752450855765, "MAE": 0.6176001730447199, "RMSE": 1.4529442402932051}, "pixel_average": {"1PE": 13.613372199612567, "2PE": 5.041679787240166, "MAE": 0.6102411791647644, "RMSE": 1.531143462864437}}}}

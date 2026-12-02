@@ -1,0 +1,40 @@
+{
+  "checkpoint": "/home/haoyang22/project/BP-Net-main/code & web/code/checkpoints/elf_depth.pth",
+  "checkpoint_sha256": "719a78168ea6721357849431861f20b899a9582634439205a0f137556fad59d8",
+  "checkpoint_epoch": 9,
+  "checkpoint_saved_metric": 1.5855815860014113,
+  "architecture_commit": "459c22c",
+  "architecture": "released_single_frame",
+  "architecture_sha256": "227df3013bd96e81371255969b20113696324b7cf818ced5723f9daac9dbd268",
+  "model_utils_sha256": "2bd448ff3ab0e9608209c7aa3abe0f0e66c7add51255437514000e4339f9a296",
+  "parameters": 89873730,
+  "strict_loading": true,
+  "input_mode": "flow",
+  "sparse_folder": "disparity/raw",
+  "target_format": "disparity",
+  "split": "/home/haoyang22/project/BP-Net-main/code & web/dataset/dsec_eval/splits-seq/test.txt",
+  "split_sha256": "d765a07b08aeaca1b6030260bf13204c71030bd2d7cb8e16479598ed2c2cba0b",
+  "split_frames": 4540,
+  "requested_frames": 4540,
+  "torch": "2.3.1+cu121",
+  "device": "cuda:4",
+  "gpu": "NVIDIA RTX A6000",
+  "precision": "float32",
+  "batch_size": 4,
+  "protocol": "Per-image metrics, then arithmetic mean; GT > 0",
+  "version": "ELF-Depth Overall Performance artifact, single frame",
+  "target_units": "disparity pixels",
+  "grouping": {
+    "Night": [
+      "zurich_city_10_a",
+      "zurich_city_10_b"
+    ],
+    "Day": [
+      "zurich_city_11_a",
+      "zurich_city_11_b",
+      "zurich_city_11_c"
+    ]
+  },
+  "grouping_basis": "Checked the corresponding local RGB frames: sequence 10 is night/dusk, sequence 11 is daylight",
+  "intrinsics": "identity, matching the existing DSEC evaluation code"
+}

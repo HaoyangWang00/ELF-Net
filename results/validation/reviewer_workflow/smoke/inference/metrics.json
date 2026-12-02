@@ -1,0 +1,175 @@
+{
+  "metadata": {
+    "checkpoint": "/tmp/elf reviewer compatible 20261202/code/checkpoints/elf_depth.pth",
+    "checkpoint_sha256": "719a78168ea6721357849431861f20b899a9582634439205a0f137556fad59d8",
+    "checkpoint_epoch": 9,
+    "checkpoint_saved_metric": 1.5855815860014113,
+    "architecture_commit": "459c22c",
+    "architecture": "released_single_frame",
+    "architecture_sha256": "227df3013bd96e81371255969b20113696324b7cf818ced5723f9daac9dbd268",
+    "model_utils_sha256": "2bd448ff3ab0e9608209c7aa3abe0f0e66c7add51255437514000e4339f9a296",
+    "parameters": 89873730,
+    "strict_loading": true,
+    "input_mode": "flow",
+    "sparse_folder": "disparity/raw",
+    "target_format": "disparity",
+    "split": "/tmp/elf reviewer compatible 20261202/dataset/splits/demo.txt",
+    "split_sha256": "62720152f1224dfa19fc02934a487742f79e08740a320307d80fb4c17305b90b",
+    "split_frames": 6,
+    "requested_frames": 6,
+    "torch": "2.3.1+cu121",
+    "device": "cuda:4",
+    "gpu": "NVIDIA RTX A6000",
+    "precision": "float32",
+    "batch_size": 1,
+    "protocol": "Per-image metrics, then arithmetic mean; GT > 0",
+    "version": "ELF-Depth Overall Performance artifact, single frame",
+    "target_units": "disparity pixels",
+    "grouping": {
+      "Night": [
+        "zurich_city_10_a",
+        "zurich_city_10_b"
+      ],
+      "Day": [
+        "zurich_city_11_a",
+        "zurich_city_11_b",
+        "zurich_city_11_c"
+      ]
+    },
+    "grouping_basis": "Checked the corresponding local RGB frames: sequence 10 is night/dusk, sequence 11 is daylight",
+    "intrinsics": "identity, matching the existing DSEC evaluation code"
+  },
+  "elapsed_seconds": 7.930791705002775,
+  "completed_frames": 6,
+  "complete": true,
+  "metrics": {
+    "Full": {
+      "frames": 6,
+      "valid_pixels": 411487,
+      "image_average": {
+        "1PE": 16.866920964815275,
+        "2PE": 6.552186541139552,
+        "MAE": 0.7129859796056454,
+        "RMSE": 1.5670433914324935
+      },
+      "pixel_average": {
+        "1PE": 16.18301428720713,
+        "2PE": 6.1834274229805555,
+        "MAE": 0.6926410000639569,
+        "RMSE": 1.5923802550047157
+      }
+    },
+    "zurich_city_10_a": {
+      "frames": 1,
+      "valid_pixels": 47453,
+      "image_average": {
+        "1PE": 20.093566265568036,
+        "2PE": 9.352411860156366,
+        "MAE": 0.9435615016118173,
+        "RMSE": 2.2735698124877506
+      },
+      "pixel_average": {
+        "1PE": 20.093566265568036,
+        "2PE": 9.352411860156366,
+        "MAE": 0.9435615016118173,
+        "RMSE": 2.2735698124877506
+      }
+    },
+    "Night": {
+      "frames": 2,
+      "valid_pixels": 92488,
+      "image_average": {
+        "1PE": 21.99082665448936,
+        "2PE": 9.289284646631973,
+        "MAE": 0.8722586577639202,
+        "RMSE": 1.8575963212166755
+      },
+      "pixel_average": {
+        "1PE": 21.9412248075426,
+        "2PE": 9.290935040221434,
+        "MAE": 0.8741227944781341,
+        "RMSE": 1.9141842745577817
+      }
+    },
+    "zurich_city_10_b": {
+      "frames": 1,
+      "valid_pixels": 45035,
+      "image_average": {
+        "1PE": 23.888087043410682,
+        "2PE": 9.226157433107582,
+        "MAE": 0.8009558139160231,
+        "RMSE": 1.4416228299456006
+      },
+      "pixel_average": {
+        "1PE": 23.888087043410682,
+        "2PE": 9.226157433107582,
+        "MAE": 0.8009558139160231,
+        "RMSE": 1.4416228299456006
+      }
+    },
+    "zurich_city_11_a": {
+      "frames": 2,
+      "valid_pixels": 170287,
+      "image_average": {
+        "1PE": 17.424044022189918,
+        "2PE": 6.687193354433332,
+        "MAE": 0.7418175708820223,
+        "RMSE": 1.7023194549868355
+      },
+      "pixel_average": {
+        "1PE": 17.307839118664372,
+        "2PE": 6.639966644547147,
+        "MAE": 0.7383418565160837,
+        "RMSE": 1.7236899664333911
+      }
+    },
+    "Day": {
+      "frames": 4,
+      "valid_pixels": 318999,
+      "image_average": {
+        "1PE": 14.30496811997823,
+        "2PE": 5.183637488393341,
+        "MAE": 0.633349640526508,
+        "RMSE": 1.4217669265404025
+      },
+      "pixel_average": {
+        "1PE": 14.513525120768403,
+        "2PE": 5.282461700506898,
+        "MAE": 0.6400236307249356,
+        "RMSE": 1.486104966320494
+      }
+    },
+    "zurich_city_11_b": {
+      "frames": 1,
+      "valid_pixels": 70575,
+      "image_average": {
+        "1PE": 8.670208997520369,
+        "2PE": 2.7375132837407015,
+        "MAE": 0.4745419093087089,
+        "RMSE": 1.008801094306505
+      },
+      "pixel_average": {
+        "1PE": 8.670208997520369,
+        "2PE": 2.7375132837407015,
+        "MAE": 0.4745419093087089,
+        "RMSE": 1.008801094306505
+      }
+    },
+    "zurich_city_11_c": {
+      "frames": 1,
+      "valid_pixels": 78137,
+      "image_average": {
+        "1PE": 13.701575438012721,
+        "2PE": 4.622649960965996,
+        "MAE": 0.5752215110332783,
+        "RMSE": 1.2736277018814341
+      },
+      "pixel_average": {
+        "1PE": 13.701575438012721,
+        "2PE": 4.622649960965996,
+        "MAE": 0.5752215110332783,
+        "RMSE": 1.2736277018814341
+      }
+    }
+  }
+}

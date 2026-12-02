@@ -1,0 +1,122 @@
+[
+  {
+    "group": "Full",
+    "metric": "1PE",
+    "actual": 16.675497195622764,
+    "reference": 16.67542013563858,
+    "difference": 7.705998418572335e-05,
+    "tolerance": 0.0005,
+    "within_tolerance": true,
+    "same_two_decimals": true
+  },
+  {
+    "group": "Full",
+    "metric": "2PE",
+    "actual": 6.658606748809656,
+    "reference": 6.658625946088275,
+    "difference": -1.9197278619209612e-05,
+    "tolerance": 0.0005,
+    "within_tolerance": true,
+    "same_two_decimals": true
+  },
+  {
+    "group": "Full",
+    "metric": "MAE",
+    "actual": 0.708636088457093,
+    "reference": 0.7086359542388383,
+    "difference": 1.3421825473258764e-07,
+    "tolerance": 0.0005,
+    "within_tolerance": true,
+    "same_two_decimals": true
+  },
+  {
+    "group": "Full",
+    "metric": "RMSE",
+    "actual": 1.5860627731727828,
+    "reference": 1.5860622807356168,
+    "difference": 4.924371659331683e-07,
+    "tolerance": 0.0005,
+    "within_tolerance": true,
+    "same_two_decimals": true
+  },
+  {
+    "group": "Night",
+    "metric": "1PE",
+    "actual": 19.19212722878437,
+    "reference": 19.191918235843215,
+    "difference": 0.0002089929411539515,
+    "tolerance": 0.0005,
+    "within_tolerance": true,
+    "same_two_decimals": true
+  },
+  {
+    "group": "Night",
+    "metric": "2PE",
+    "actual": 8.151535244612223,
+    "reference": 8.151589873799272,
+    "difference": -5.462918704957076e-05,
+    "tolerance": 0.0005,
+    "within_tolerance": true,
+    "same_two_decimals": true
+  },
+  {
+    "group": "Night",
+    "metric": "MAE",
+    "actual": 0.7962527490637873,
+    "reference": 0.7962520334238911,
+    "difference": 7.156398962315791e-07,
+    "tolerance": 0.0005,
+    "within_tolerance": true,
+    "same_two_decimals": true
+  },
+  {
+    "group": "Night",
+    "metric": "RMSE",
+    "actual": 1.7654158242092157,
+    "reference": 1.7654165145583645,
+    "difference": -6.903491487353364e-07,
+    "tolerance": 0.0005,
+    "within_tolerance": true,
+    "same_two_decimals": true
+  },
+  {
+    "group": "Day",
+    "metric": "1PE",
+    "actual": 13.948666765014893,
+    "reference": 13.948732657628877,
+    "difference": -6.589261398382007e-05,
+    "tolerance": 0.0005,
+    "within_tolerance": true,
+    "same_two_decimals": true
+  },
+  {
+    "group": "Day",
+    "metric": "2PE",
+    "actual": 5.040982068410454,
+    "reference": 5.040962874346342,
+    "difference": 1.9194064111438536e-05,
+    "tolerance": 0.0005,
+    "within_tolerance": true,
+    "same_two_decimals": true
+  },
+  {
+    "group": "Day",
+    "metric": "MAE",
+    "actual": 0.6137012854775588,
+    "reference": 0.6137017812439279,
+    "difference": -4.957663691795844e-07,
+    "tolerance": 0.0005,
+    "within_tolerance": true,
+    "same_two_decimals": true
+  },
+  {
+    "group": "Day",
+    "metric": "RMSE",
+    "actual": 1.3917293388005854,
+    "reference": 1.3917275647854068,
+    "difference": 1.7740151785350378e-06,
+    "tolerance": 0.0005,
+    "within_tolerance": true,
+    "same_two_decimals": true
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "paper": "1. paper/ELF-Depth/7. evaluation.tex",
+  "row": "ELF-Depth (standalone, no MOS)",
+  "frames": 4540,
+  "matches": 12,
+  "total": 12,
+  "comparison": [
+    {
+      "group": "Full",
+      "metric": "1PE",
+      "paper": "16.68",
+      "artifact": "16.68",
+      "unrounded_artifact": 16.67538881435499,
+      "match": true
+    },
+    {
+      "group": "Full",
+      "metric": "2PE",
+      "paper": "6.66",
+      "artifact": "6.66",
+      "unrounded_artifact": 6.658599934928589,
+      "match": true
+    },
+    {
+      "group": "Full",
+      "metric": "MAE",
+      "paper": "0.71",
+      "artifact": "0.71",
+      "unrounded_artifact": 0.7086361500987518,
+      "match": true
+    },
+    {
+      "group": "Full",
+      "metric": "RMSE",
+      "paper": "1.59",
+      "artifact": "1.59",
+      "unrounded_artifact": 1.5860612070004743,
+      "match": true
+    },
+    {
+      "group": "Night",
+      "metric": "1PE",
+      "paper": "19.19",
+      "artifact": "19.19",
+      "unrounded_artifact": 19.191904707936125,
+      "match": true
+    },
+    {
+      "group": "Night",
+      "metric": "2PE",
+      "paper": "8.15",
+      "artifact": "8.15",
+      "unrounded_artifact": 8.151527533035546,
+      "match": true
+    },
+    {
+      "group": "Night",
+      "metric": "MAE",
+      "paper": "0.80",
+      "artifact": "0.80",
+      "unrounded_artifact": 0.7962524702079219,
+      "match": true
+    },
+    {
+      "group": "Night",
+      "metric": "RMSE",
+      "paper": "1.77",
+      "artifact": "1.77",
+      "unrounded_artifact": 1.7654150441626069,
+      "match": true
+    },
+    {
+      "group": "Day",
+      "metric": "1PE",
+      "paper": "13.95",
+      "artifact": "13.95",
+      "unrounded_artifact": 13.948682056784975,
+      "match": true
+    },
+    {
+      "group": "Day",
+      "metric": "2PE",
+      "paper": "5.04",
+      "artifact": "5.04",
+      "unrounded_artifact": 5.040976227204623,
+      "match": true
+    },
+    {
+      "group": "Day",
+      "metric": "MAE",
+      "paper": "0.61",
+      "artifact": "0.61",
+      "unrounded_artifact": 0.6137017160566454,
+      "match": true
+    },
+    {
+      "group": "Day",
+      "metric": "RMSE",
+      "paper": "1.39",
+      "artifact": "1.39",
+      "unrounded_artifact": 1.39172692084178,
+      "match": true
+    }
+  ],
+  "scope": "Table I ELF-Depth row only; comparison methods and scene-level examples are not newly reproduced."
+}

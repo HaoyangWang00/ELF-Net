@@ -1,0 +1,10 @@
+{
+  "python": "3.12.12",
+  "torch": "2.3.1+cu121",
+  "cuda_available": true,
+  "gpu_count": 8,
+  "cuda_runtime": "12.1",
+  "checkpoint_sha256": "719a78168ea6721357849431861f20b899a9582634439205a0f137556fad59d8",
+  "strict_load": true,
+  "parameters": 89873730
+}
